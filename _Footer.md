@@ -1,1 +1,1 @@
-Děkuji za všechno 👍 
+[Domovská stránka](https://github.com/Dxnxex/SpaceEngineersCestina.wiki.git)
