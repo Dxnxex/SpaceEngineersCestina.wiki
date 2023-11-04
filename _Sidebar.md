@@ -1,1 +1,0 @@
-[Domovská stránka](https://github.com/Dxnxex/SpaceEngineersCestina/wiki/Domovsk%C3%A1-str%C3%A1nka)
