@@ -1,1 +1,1 @@
-Vítejte na domovské stránce
+Děkuji za všechno 👍 
