@@ -1,1 +1,1 @@
-Co to t o?
+Vítejte na domovské stránce
